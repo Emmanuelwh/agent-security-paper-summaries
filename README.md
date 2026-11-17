@@ -18,12 +18,12 @@
 
 ### 2026
 
-> AI conference entries retain their official presentation labels. `Boundary case` marks papers included for completeness even though their protected object or primary contribution extends beyond adversarial agent security.
+> AI conference entries retain their official presentation labels.
 
 #### ICSE
 
 - [AgentSpec: Customizable Runtime Enforcement for Safe and Reliable LLM Agents](https://conf.researchr.org/details/icse-2026/icse-2026-research-track/29/AgentSpec-Customizable-Runtime-Enforcement-for-Safe-and-Reliable-LLM-Agents)
-- [TaintP2X: Detecting Taint-Style Prompt-to-Anything Injection Vulnerabilities in LLM-Integrated Applications](https://conf.researchr.org/details/icse-2026/icse-2026-research-track/157/TaintP2X-Detecting-Taint-Style-Prompt-to-Anything-Injection-Vulnerabilities-in-LLM-I) (Boundary case: broader LLM-integrated applications)
+- [TaintP2X: Detecting Taint-Style Prompt-to-Anything Injection Vulnerabilities in LLM-Integrated Applications](https://conf.researchr.org/details/icse-2026/icse-2026-research-track/157/TaintP2X-Detecting-Taint-Style-Prompt-to-Anything-Injection-Vulnerabilities-in-LLM-I)
 
 #### FSE
 
@@ -35,7 +35,7 @@
 - [How Your Credentials Are Leaked by LLM Agent Skills: An Empirical Study](https://conf.researchr.org/details/ase-2026/ase-2026-research-track/43/How-Your-Credentials-Are-Leaked-by-LLM-Agent-Skills-An-Empirical-Study)
 - [When Compression Becomes an Attack Surface: Black-Box Attacks on Prompt-Compressed LLM Agents](https://conf.researchr.org/details/ase-2026/ase-2026-research-track/64/When-Compression-Becomes-an-Attack-Surface-Black-Box-Attacks-on-Prompt-Compressed-LL)
 - [MalSkills: Detecting Malicious Skills in the Agentic Supply Chain via Neuro-Symbolic Reasoning](https://doi.org/10.1145/3832783.3834375)
-- ["Impossible to Hide Secret ...": Uncovering Security and Privacy Issues in LLM-Native IDEs](https://conf.researchr.org/details/ase-2026/ase-2026-research-track/133/-Impossible-to-Hide-Secret-Uncovering-Security-and-Privacy-Issues-in-LLM-Native) (Boundary case)
+- ["Impossible to Hide Secret ...": Uncovering Security and Privacy Issues in LLM-Native IDEs](https://conf.researchr.org/details/ase-2026/ase-2026-research-track/133/-Impossible-to-Hide-Secret-Uncovering-Security-and-Privacy-Issues-in-LLM-Native)
 
 #### ISSTA
 
@@ -64,7 +64,7 @@
 - [ACE: A Security Architecture for LLM-Integrated App Systems](https://www.ndss-symposium.org/ndss-paper/ace-a-security-architecture-for-llm-integrated-app-systems/)
 - [SAGA: A Security Architecture for Governing AI Agentic Systems](https://www.ndss-symposium.org/ndss-paper/saga-a-security-architecture-for-governing-ai-agentic-systems/)
 - [Prompt Injection Attack to Tool Selection in LLM Agents](https://www.ndss-symposium.org/ndss-paper/prompt-injection-attack-to-tool-selection-in-llm-agents/)
-- [ObliInjection: Order-Oblivious Prompt Injection Attack to LLM Agents with Multi-source Data](https://www.ndss-symposium.org/ndss-paper/obliinjection-order-oblivious-prompt-injection-attack-to-llm-agents-with-multi-source-data/) (Boundary case)
+- [ObliInjection: Order-Oblivious Prompt Injection Attack to LLM Agents with Multi-source Data](https://www.ndss-symposium.org/ndss-paper/obliinjection-order-oblivious-prompt-injection-attack-to-llm-agents-with-multi-source-data/)
 - [Les Dissonances: Cross-Tool Harvesting and Polluting in Pool-of-Tools Empowered LLM Agents](https://www.ndss-symposium.org/ndss-paper/les-dissonances-cross-tool-harvesting-and-polluting-in-pool-of-tools-empowered-llm-agents/)
 
 #### IEEE S&P
@@ -73,13 +73,28 @@
 - [Site Isolation is Dead: How Site Isolation is Broken in Agentic Browsers and Extensions](https://doi.org/10.1109/SP63933.2026.00241)
 - [Towards Automating Data Access Permissions in AI Agents](https://doi.org/10.1109/SP63933.2026.00018)
 - [Investigating the Impact of Dark Patterns on LLM-Based Web Agents](https://doi.org/10.1109/SP63933.2026.00042)
-- [Demystifying the (In)Security of OAuth-based Account Linking in Connector Ecosystems](https://doi.org/10.1109/SP63933.2026.00128) (Boundary case)
+- [Demystifying the (In)Security of OAuth-based Account Linking in Connector Ecosystems](https://doi.org/10.1109/SP63933.2026.00128)
+
+#### CCS
+
+- [Mind the Gap: Action Rebinding Attacks against Android GUI Agents](https://doi.org/10.1145/3830454.3832590)
+- [MirrorGuard: Toward Secure Computer-Use Agents via Simulation-to-Real Reasoning Correction](https://doi.org/10.1145/3830454.3832704)
+- [zkAgent: Verifiable LLM Agent Execution via One-Shot Transcript Proofs](https://doi.org/10.1145/3830454.3846564)
+- [SkillScope: Toward Fine-Grained Least-Privilege Enforcement for Agent Skills](https://doi.org/10.1145/3830454.3846588)
+- [Safeguarding LLM Agents against Long-Horizon Threats via Shadow Memory](https://doi.org/10.1145/3830454.3846601)
+- [Governing AI Agent with Capability and Delegation Chain](https://doi.org/10.1145/3830454.3846604)
+- [A Large-scale Measurement of In-Page Prompt Injections Against LLM Web Agents](https://doi.org/10.1145/3830454.3846661)
+- [MemPoison: Bypassing Selective Memory Mechanisms to Plant Backdoors in LLM Agents](https://doi.org/10.1145/3830454.3846674)
+- [Comment and Control: Hijacking Agentic Workflows via Context-Grounded Evolution](https://doi.org/10.1145/3830454.3846775)
+- [PriMobiBench: Characterizing Visual Privacy Leakage in VLM-Driven Mobile GUI Agents](https://doi.org/10.1145/3830454.3846776)
+- [ContractGuard: Auditing Semantic Contracts of MCP Tools for Security Violations](https://doi.org/10.1145/3830454.3846789)
+- [MetaMancer: Practical Tool Selection Attacks against LLM Agents](https://doi.org/10.1145/3830454.3846793)
 
 #### NeurIPS
 
 - [LITMUS: Benchmarking Behavioral Jailbreaks of LLM Agents in Real OS Environments](https://openreview.net/forum?id=iCXoa3VMy0) (Oral)
-- [Soteria: Formally Verified Planning with Runtime Enforcement for Safe LLM Agents](https://openreview.net/forum?id=9url1EFMaU) (Oral; safety/reliability boundary)
-- [AgentAbstain: Do LLM Agents Know When Not to Act?](https://openreview.net/forum?id=Iee7eL6QV0) (Oral; safety/reliability boundary)
+- [Soteria: Formally Verified Planning with Runtime Enforcement for Safe LLM Agents](https://openreview.net/forum?id=9url1EFMaU) (Oral)
+- [AgentAbstain: Do LLM Agents Know When Not to Act?](https://openreview.net/forum?id=Iee7eL6QV0) (Oral)
 
 #### ICLR
 
@@ -124,7 +139,7 @@
 
 #### ICSE
 
-- [Prompt-to-SQL Injections in LLM-Integrated Web Applications: Risks and Defenses](https://conf.researchr.org/details/icse-2025/icse-2025-research-track/31/Prompt-to-SQL-Injections-in-LLM-Integrated-Web-Applications-Risks-and-Defenses) (Boundary case)
+- [Prompt-to-SQL Injections in LLM-Integrated Web Applications: Risks and Defenses](https://conf.researchr.org/details/icse-2025/icse-2025-research-track/31/Prompt-to-SQL-Injections-in-LLM-Integrated-Web-Applications-Risks-and-Defenses)
 
 #### NDSS
 
@@ -239,7 +254,7 @@ Benchmarks, test environments, and empirical evaluations that measure agent secu
 - [RedTeamCUA: Realistic Adversarial Testing of Computer-Use Agents in Hybrid Web-OS Environments](https://openreview.net/pdf?id=yWwrgcBoK3) (ICLR '26; Oral)
 - [ST-WebAgentBench: A Benchmark for Evaluating Safety and Trustworthiness in Web Agents](https://openreview.net/pdf/0846b87f9fc1335b49ed0f9aec51ffb55f7395f1.pdf) (ICLR '26; Poster)
 - [A2ASecBench: A Protocol-Aware Security Benchmark for Agent-to-Agent Multi-Agent Systems](https://openreview.net/pdf/cbf9372232d6c3383d426389d44c490277480d16.pdf) (ICLR '26; Poster)
-- [AgentAbstain: Do LLM Agents Know When Not to Act?](https://openreview.net/forum?id=Iee7eL6QV0) (NeurIPS '26; Oral; safety/reliability boundary)
+- [AgentAbstain: Do LLM Agents Know When Not to Act?](https://openreview.net/forum?id=Iee7eL6QV0) (NeurIPS '26; Oral)
 - [MATE: Policy-Aware Security Auditing for Mobile Agents via Synthesis-Driven Trajectory Learning](https://www.usenix.org/conference/usenixsecurity26/presentation/jiang-changyue) (USENIX Security '26)
 - [Red-Teaming Coding Agents from a Tool-Invocation Perspective: An Empirical Security Assessment](https://conf.researchr.org/details/issta-2026/issta-2026-research-papers/176/Red-Teaming-Coding-Agents-from-a-Tool-Invocation-Perspective-An-Empirical-Security-A) (ISSTA '26)
 - [OS-Harm: A Benchmark for Measuring Safety of Computer Use Agents](https://papers.neurips.cc/paper_files/paper/2025/hash/4009bff0cd87ba2203c8e3a2f082aaec-Abstract-Datasets_and_Benchmarks_Track.html) (NeurIPS '25; Spotlight)
@@ -265,16 +280,18 @@ Attacks that place malicious instructions in external content, tool streams, ret
 
 #### Indirect and Context-Aware Attacks
 
+- [A Large-scale Measurement of In-Page Prompt Injections Against LLM Web Agents](https://doi.org/10.1145/3830454.3846661) (CCS '26)
+- [Comment and Control: Hijacking Agentic Workflows via Context-Grounded Evolution](https://doi.org/10.1145/3830454.3846775) (CCS '26)
 - [When Compression Becomes an Attack Surface: Black-Box Attacks on Prompt-Compressed LLM Agents](https://conf.researchr.org/details/ase-2026/ase-2026-research-track/64/When-Compression-Becomes-an-Attack-Surface-Black-Box-Attacks-on-Prompt-Compressed-LL) (ASE '26)
 - [Prompt Injection Attack to Tool Selection in LLM Agents](https://www.ndss-symposium.org/ndss-paper/prompt-injection-attack-to-tool-selection-in-llm-agents/) (NDSS '26)
-- [ObliInjection: Order-Oblivious Prompt Injection Attack to LLM Agents with Multi-source Data](https://www.ndss-symposium.org/ndss-paper/obliinjection-order-oblivious-prompt-injection-attack-to-llm-agents-with-multi-source-data/) (NDSS '26; Boundary case)
+- [ObliInjection: Order-Oblivious Prompt Injection Attack to LLM Agents with Multi-source Data](https://www.ndss-symposium.org/ndss-paper/obliinjection-order-oblivious-prompt-injection-attack-to-llm-agents-with-multi-source-data/) (NDSS '26)
 - [Monitoring Decomposition Attacks with Lightweight Sequential Monitors](https://proceedings.iclr.cc/paper_files/paper/2026/hash/2985777c8f2152664946ed30deb77291-Abstract-Conference.html) (ICLR '26; Poster)
 - [Adaptive Attacks on Trusted Monitors Subvert AI Control Protocols](https://proceedings.iclr.cc/paper_files/paper/2026/hash/54b153ad8a138f4c186f21a8b7341d5e-Abstract-Conference.html) (ICLR '26; Poster)
 - [DECEPTION: How Dark Patterns Manipulate Web Agents](https://openreview.net/attachment?id=G7Dan0L7ho&name=pdf) (ICLR '26; Poster)
-- [TaintP2X: Detecting Taint-Style Prompt-to-Anything Injection Vulnerabilities in LLM-Integrated Applications](https://conf.researchr.org/details/icse-2026/icse-2026-research-track/157/TaintP2X-Detecting-Taint-Style-Prompt-to-Anything-Injection-Vulnerabilities-in-LLM-I) (ICSE '26; Boundary case)
+- [TaintP2X: Detecting Taint-Style Prompt-to-Anything Injection Vulnerabilities in LLM-Integrated Applications](https://conf.researchr.org/details/icse-2026/icse-2026-research-track/157/TaintP2X-Detecting-Taint-Style-Prompt-to-Anything-Injection-Vulnerabilities-in-LLM-I) (ICSE '26)
 - [EIA: Environmental Injection Attack on Generalist Web Agents for Privacy Leakage](https://proceedings.iclr.cc/paper_files/paper/2025/hash/a73474c359ed523e6cd3174ed29a4d56-Abstract-Conference.html) (ICLR '25; Poster)
 - [AdvAgent: Controllable Blackbox Red-teaming on Web Agents](https://proceedings.mlr.press/v267/xu25m.html) (ICML '25; Poster)
-- [Prompt-to-SQL Injections in LLM-Integrated Web Applications: Risks and Defenses](https://conf.researchr.org/details/icse-2025/icse-2025-research-track/31/Prompt-to-SQL-Injections-in-LLM-Integrated-Web-Applications-Risks-and-Defenses) (ICSE '25; Boundary case)
+- [Prompt-to-SQL Injections in LLM-Integrated Web Applications: Risks and Defenses](https://conf.researchr.org/details/icse-2025/icse-2025-research-track/31/Prompt-to-SQL-Injections-in-LLM-Integrated-Web-Applications-Risks-and-Defenses) (ICSE '25)
 - [MUZZLE: Adaptive Agentic Red-Teaming of Web Agents Against Indirect Prompt Injection Attacks](https://www.usenix.org/conference/usenixsecurity26/presentation/syros) (USENIX Security '26)
 - [AGENTVIGIL: Automatic Black-Box Red-teaming for Indirect Prompt Injection against LLM Agents](https://aclanthology.org/2025.findings-emnlp.1258/) (EMNLP Findings '25)
 - [Breaking ReAct Agents: Foot-in-the-Door Attack Will Get You In](https://aclanthology.org/2025.findings-naacl.363/) (NAACL Findings '25)
@@ -296,6 +313,7 @@ Model-level, runtime, and architectural defenses that preserve user intent and c
 
 #### Instruction and Intent Defenses
 
+- [MirrorGuard: Toward Secure Computer-Use Agents via Simulation-to-Real Reasoning Correction](https://doi.org/10.1145/3830454.3832704) (CCS '26)
 - [Safeguarding LLM Agents from Misalignment through Provenance Analysis](https://conf.researchr.org/details/ase-2026/ase-2026-research-track/239/Safeguarding-LLM-Agents-from-Misalignment-through-Provenance-Analysis) (ASE '26)
 - [Optimizing Agent Planning for Security and Autonomy](https://openreview.net/pdf/1d8e643bf94ce0bea80f37ecd76352aa34e4e4cf.pdf) (ICLR '26; Poster)
 - [StruQ: Defending Against Prompt Injection with Structured Queries](https://www.usenix.org/conference/usenixsecurity25/presentation/chen-sizhe) (USENIX Security '25)
@@ -305,11 +323,14 @@ Model-level, runtime, and architectural defenses that preserve user intent and c
 
 #### Runtime and Graph-Based Defenses
 
+- [zkAgent: Verifiable LLM Agent Execution via One-Shot Transcript Proofs](https://doi.org/10.1145/3830454.3846564) (CCS '26)
+- [Safeguarding LLM Agents against Long-Horizon Threats via Shadow Memory](https://doi.org/10.1145/3830454.3846601) (CCS '26)
+- [Governing AI Agent with Capability and Delegation Chain](https://doi.org/10.1145/3830454.3846604) (CCS '26)
 - [AgentSpec: Customizable Runtime Enforcement for Safe and Reliable LLM Agents](https://conf.researchr.org/details/icse-2026/icse-2026-research-track/29/AgentSpec-Customizable-Runtime-Enforcement-for-Safe-and-Reliable-LLM-Agents) (ICSE '26)
 - [AgentBound: Securing Execution Boundaries of AI Agents](https://conf.researchr.org/details/fse-2026/fse-2026-research-papers/14/AgentBound-Securing-Execution-Boundaries-of-AI-Agents) (FSE '26)
 - [ACE: A Security Architecture for LLM-Integrated App Systems](https://www.ndss-symposium.org/ndss-paper/ace-a-security-architecture-for-llm-integrated-app-systems/) (NDSS '26)
 - [SAGA: A Security Architecture for Governing AI Agentic Systems](https://www.ndss-symposium.org/ndss-paper/saga-a-security-architecture-for-governing-ai-agentic-systems/) (NDSS '26)
-- [Soteria: Formally Verified Planning with Runtime Enforcement for Safe LLM Agents](https://openreview.net/forum?id=9url1EFMaU) (NeurIPS '26; Oral; safety/reliability boundary)
+- [Soteria: Formally Verified Planning with Runtime Enforcement for Safe LLM Agents](https://openreview.net/forum?id=9url1EFMaU) (NeurIPS '26; Oral)
 - [SafeHarbor: Defining Precise Decision Boundaries via Hierarchical Memory-Augmented Guardrail for LLM Agent Safety](https://proceedings.mlr.press/v306/liu26fn.html) (ICML '26; Poster)
 - [AIR: Improving Agent Safety through Incident Response](https://proceedings.mlr.press/v306/xiao26n.html) (ICML '26; Poster)
 - [AgentSentinel: An End-to-End and Real-Time Security Defense Framework for Computer-Use Agents](https://doi.org/10.1145/3719027.3765064) (CCS '25)
@@ -328,18 +349,21 @@ Unsafe tool selection, taint propagation, permission control, and action validat
 
 #### Plugins, APIs, and Agent Frameworks
 
+- [ContractGuard: Auditing Semantic Contracts of MCP Tools for Security Violations](https://doi.org/10.1145/3830454.3846789) (CCS '26)
 - [Beyond the Protocol: Unveiling Attack Vectors in the Model Context Protocol (MCP) Ecosystem](https://ieeexplore.ieee.org/document/11528180/) (IEEE TSE '26)
 - [MalSkills: Detecting Malicious Skills in the Agentic Supply Chain via Neuro-Symbolic Reasoning](https://doi.org/10.1145/3832783.3834375) (ASE '26)
 - ["Do Not Mention This to the User": Detecting and Understanding Malicious Agent Skills in the Wild](https://www.usenix.org/conference/usenixsecurity26/presentation/liu-yi) (USENIX Security '26)
 - [Parasites in the Toolchain: A Large-Scale Analysis of Attacks on the MCP Ecosystem](https://doi.org/10.1109/SP63933.2026.00154) (IEEE S&P '26)
-- ["Impossible to Hide Secret ...": Uncovering Security and Privacy Issues in LLM-Native IDEs](https://conf.researchr.org/details/ase-2026/ase-2026-research-track/133/-Impossible-to-Hide-Secret-Uncovering-Security-and-Privacy-Issues-in-LLM-Native) (ASE '26; Boundary case)
-- [Demystifying the (In)Security of OAuth-based Account Linking in Connector Ecosystems](https://doi.org/10.1109/SP63933.2026.00128) (IEEE S&P '26; Boundary case)
+- ["Impossible to Hide Secret ...": Uncovering Security and Privacy Issues in LLM-Native IDEs](https://conf.researchr.org/details/ase-2026/ase-2026-research-track/133/-Impossible-to-Hide-Secret-Uncovering-Security-and-Privacy-Issues-in-LLM-Native) (ASE '26)
+- [Demystifying the (In)Security of OAuth-based Account Linking in Connector Ecosystems](https://doi.org/10.1109/SP63933.2026.00128) (IEEE S&P '26)
 - [Security Debt in LLM Agent Applications: A Measurement Study of Vulnerabilities and Mitigation Trade-offs](https://conf.researchr.org/details/ase-2025/ase-2025-papers/19/Security-Debt-in-LLM-Agent-Applications-A-Measurement-Study-of-Vulnerabilities-and-M) (ASE '25)
 - [Exploring ChatGPT App Ecosystem: Distribution, Deployment and Security](https://doi.org/10.1145/3691620.3695510) (ASE '24)
 - [Identifying the Risks of LM Agents with an LM-Emulated Sandbox](https://proceedings.iclr.cc/paper_files/paper/2024/hash/7274ed909a312d4d869cc328ad1c5f04-Abstract-Conference.html) (ICLR '24)
 
 #### Tool Invocation and Taint
 
+- [SkillScope: Toward Fine-Grained Least-Privilege Enforcement for Agent Skills](https://doi.org/10.1145/3830454.3846588) (CCS '26)
+- [MetaMancer: Practical Tool Selection Attacks against LLM Agents](https://doi.org/10.1145/3830454.3846793) (CCS '26)
 - [Datura: Progressive Red Teaming Testing for Tool Invocation Chain in LLM Agents](https://conf.researchr.org/details/issta-2026/issta-2026-research-papers/10/Datura-Progressive-Red-Teaming-Testing-for-Tool-Invocation-Chain-in-LLM-Agents) (ISSTA '26)
 - [Towards Automating Data Access Permissions in AI Agents](https://doi.org/10.1109/SP63933.2026.00018) (IEEE S&P '26)
 - [MATE: Policy-Aware Security Auditing for Mobile Agents via Synthesis-Driven Trajectory Learning](https://www.usenix.org/conference/usenixsecurity26/presentation/jiang-changyue) (USENIX Security '26)
@@ -350,6 +374,7 @@ Unsafe tool selection, taint propagation, permission control, and action validat
 
 #### Web and Environment Interaction
 
+- [Mind the Gap: Action Rebinding Attacks against Android GUI Agents](https://doi.org/10.1145/3830454.3832590) (CCS '26)
 - [Site Isolation is Dead: How Site Isolation is Broken in Agentic Browsers and Extensions](https://doi.org/10.1109/SP63933.2026.00241) (IEEE S&P '26)
 - [When AIOps Become "AI Oops": Subverting LLM-driven IT Operations via Telemetry Manipulation](https://www.usenix.org/conference/usenixsecurity26/presentation/pasquini) (USENIX Security '26)
 - [Investigating the Impact of Dark Patterns on LLM-Based Web Agents](https://doi.org/10.1109/SP63933.2026.00042) (IEEE S&P '26)
@@ -364,6 +389,7 @@ Attacks and defenses involving persistent memory, knowledge bases, private data,
 
 #### Memory and Knowledge-Base Poisoning
 
+- [MemPoison: Bypassing Selective Memory Mechanisms to Plant Backdoors in LLM Agents](https://doi.org/10.1145/3830454.3846674) (CCS '26)
 - [Memory Injection Attacks on LLM Agents via Query-Only Interaction](https://proceedings.neurips.cc/paper_files/paper/2025/hash/42a97bbd9844d2bf68596730af80bcdf-Abstract-Conference.html) (NeurIPS '25; Poster)
 - [Here Comes the AI Worm: Preventing the Propagation of Adversarial Self-Replicating Prompts Within GenAI Ecosystems](https://doi.org/10.1145/3719027.3765196) (CCS '25)
 - [AgentPoison: Red-teaming LLM Agents via Poisoning Memory or Knowledge Bases](https://proceedings.neurips.cc/paper_files/paper/2024/hash/eb113910e9c3f6242541c1652e30dfd6-Abstract-Conference.html) (NeurIPS '24)
@@ -371,6 +397,7 @@ Attacks and defenses involving persistent memory, knowledge bases, private data,
 
 #### Privacy Leakage
 
+- [PriMobiBench: Characterizing Visual Privacy Leakage in VLM-Driven Mobile GUI Agents](https://doi.org/10.1145/3830454.3846776) (CCS '26)
 - [How Your Credentials Are Leaked by LLM Agent Skills: An Empirical Study](https://conf.researchr.org/details/ase-2026/ase-2026-research-track/43/How-Your-Credentials-Are-Leaked-by-LLM-Agent-Skills-An-Empirical-Study) (ASE '26)
 - [Network-Level Prompt and Trait Leakage in Local Research Agents](https://www.usenix.org/conference/usenixsecurity26/presentation/jeong) (USENIX Security '26)
 - [PrivAct: Internalizing Contextual Privacy Preservation via Multi-Agent Preference Training](https://proceedings.mlr.press/v306/cheng26o.html) (ICML '26; Poster)

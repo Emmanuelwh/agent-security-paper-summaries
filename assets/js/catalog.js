@@ -643,7 +643,6 @@
     if (value === 'poster') return 'Poster';
     if (value === 'spotlight') return 'Spotlight';
     if (value === 'oral') return 'Oral';
-    if (value === 'boundary case') return 'Boundary case';
     return '';
   }
 
